@@ -1,0 +1,38 @@
+{
+  "name": "B2B Hiring Signals Monitor (Greenhouse, Lever & Ashby)",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "days", "daysInterval": 1 }] } },
+      "id": "daily-trigger",
+      "name": "Daily Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/3DPrintHelmstedt~ats-company-jobs-mcp/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer YOUR_APIFY_TOKEN" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"companies\": [\"ashby:linear\", \"greenhouse:stripe\", \"lever:palantir\"], \"keywords\": [\"ai\", \"engineer\"], \"remoteOnly\": false, \"maxJobsPerCompany\": 10}"
+      },
+      "id": "http-ats-1",
+      "name": "Fetch Multi-ATS Jobs",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Daily Check": { "main": [[{ "node": "Fetch Multi-ATS Jobs", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

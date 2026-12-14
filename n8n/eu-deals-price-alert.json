@@ -1,0 +1,38 @@
+{
+  "name": "EU Deals Price-Drop Alert (MyDealz, HotUKDeals, Dealabs)",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "hours", "hoursInterval": 2 }] } },
+      "id": "hourly-trigger",
+      "name": "Every 2 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/3DPrintHelmstedt~eu-pepper-deals-monitor/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer YOUR_APIFY_TOKEN" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"sites\": [\"mydealz\", \"preisjaeger\"], \"feedType\": \"hot\", \"minTemperature\": 150, \"maxPrice\": 100, \"maxDealsPerSite\": 10}"
+      },
+      "id": "http-deals-1",
+      "name": "Fetch Hot EU Deals",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Every 2 Hours": { "main": [[{ "node": "Fetch Hot EU Deals", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-toolkit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "3DPrintHelmstedt/global-kyb-due-diligence-mcp,3DPrintHelmstedt/eu-uk-us-public-tenders-mcp,3DPrintHelmstedt/ai-readiness-geo-auditor,3DPrintHelmstedt/dach-company-enrichment,3DPrintHelmstedt/saas-opportunity-radar,3DPrintHelmstedt/eu-pepper-deals-monitor,3DPrintHelmstedt/ats-company-jobs-mcp"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}

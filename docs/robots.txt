@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atharros.github.io/apify-mcp-toolkit/sitemap.xml

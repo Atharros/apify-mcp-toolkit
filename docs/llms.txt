@@ -1,0 +1,18 @@
+# Apify MCP & n8n Zero-Browser Automation Toolkit
+
+> 7 zero-browser, Pay-per-Event Apify Actors for AI agents (MCP), n8n workflows, B2B KYB, GEO audits, public tenders, ATS hiring signals & EU deals.
+
+## Hosted Actors
+- [Website AI-Readiness, GEO & Tech-Health Auditor (MCP Ready)](https://apify.com/3DPrintHelmstedt/ai-readiness-geo-auditor): Fast zero-browser website audit for AI search readiness: robots.txt AI crawlers, llms.txt, JSON-LD schema, security headers, SPF/DMARC. MCP ready.
+- [DACH Company & Impressum Enrichment + EU VIES VAT Check (MCP)](https://apify.com/3DPrintHelmstedt/dach-company-enrichment): Extract legal company data from DE/AT/CH Impressum pages (HRB, USt-IdNr, legal form) with live EU VIES VAT verification, tech stack & DNS checks.
+- [SaaS & Plugin Opportunity Radar (WP, HN & GitHub, MCP)](https://apify.com/3DPrintHelmstedt/saas-opportunity-radar): Find underserved SaaS & plugin niches via official WordPress, Hacker News & GitHub APIs. 0-100 opportunity score, zero browser, PII-free. MCP ready.
+- [EU Deals Monitor (MyDealz, Dealabs, HotUKDeals, Pepper)](https://apify.com/3DPrintHelmstedt/eu-pepper-deals-monitor): Zero-browser EU deals monitor for MyDealz DE, Preisjaeger AT, Dealabs FR, HotUKDeals UK & Pepper feeds. Filter by keyword, price & temperature. MCP.
+- [ATS Company Jobs Scraper (Greenhouse, Lever & Ashby)](https://apify.com/3DPrintHelmstedt/ats-company-jobs-mcp): Zero-browser ATS job board scraper using official Greenhouse, Lever & Ashby JSON APIs. Auto-detects ATS, extracts remote jobs & salary. MCP ready.
+- [Global KYB & Entity Verification (LEI, VIES, SEC, OFAC)](https://apify.com/3DPrintHelmstedt/global-kyb-due-diligence-mcp): Multi-source KYB & entity due diligence across GLEIF LEI, EU VIES VAT, SEC EDGAR, US OFAC sanctions & RDAP domain age. 0-100 Trust Score. MCP ready.
+- [EU, UK & US Public Tenders (TED, UK OCDS & USAspending)](https://apify.com/3DPrintHelmstedt/eu-uk-us-public-tenders-mcp): Monitor EU TED v3, UK Contracts Finder OCDS & USAspending.gov federal contracts in one unified JSON schema with 0-100 Bid-Fit scoring. MCP ready.
+
+## Open Benchmarks & Templates
+- [Live Interactive Benchmarks & Toolkit](https://atharros.github.io/apify-mcp-toolkit/)
+- [GitHub Repository & 6 n8n Workflows](https://github.com/Atharros/apify-mcp-toolkit)
+- [Top-40 AI-Readiness & llms.txt CSV](https://raw.githubusercontent.com/Atharros/apify-mcp-toolkit/main/benchmarks/ai-readiness-top40.csv)
+- [ATS Tech Hiring Snapshot CSV](https://raw.githubusercontent.com/Atharros/apify-mcp-toolkit/main/benchmarks/ats-hiring-snapshot.csv)

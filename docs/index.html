@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apify MCP &amp; n8n Automation Toolkit — Zero-Browser B2B, KYB, GEO &amp; ATS Actors</title>
+  <meta name="description" content="7 zero-browser, Pay-per-Event Apify Actors for AI agents (MCP) &amp; n8n: Global KYB (LEI/VIES/SEC/OFAC), EU/UK/US Public Tenders, AI-Readiness/llms.txt, DACH Impressum, ATS Jobs &amp; EU Deals. Includes live Top-40 benchmarks.">
+  <link rel="canonical" href="https://atharros.github.io/apify-mcp-toolkit/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Apify MCP &amp; n8n Toolkit — 7 Zero-Browser B2B &amp; AI Actors + Live Benchmarks">
+  <meta property="og:description" content="Live Top-40 llms.txt benchmark (85% adoption), 3,319 live ATS tech roles, Global KYB 5-source showcase, 6 free n8n templates &amp; MCP configs.">
+  <meta property="og:url" content="https://atharros.github.io/apify-mcp-toolkit/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Apify MCP & n8n Zero-Browser Automation Toolkit", "url": "https://atharros.github.io/apify-mcp-toolkit/", "description": "7 zero-browser, Pay-per-Event Apify Actors with MCP configs, n8n workflow templates, and live AI-Readiness, Tech Hiring & Global KYB benchmarks."}, {"@type": "SoftwareApplication", "name": "Website AI-Readiness, GEO & Tech-Health Auditor (MCP Ready)", "description": "Fast zero-browser website audit for AI search readiness: robots.txt AI crawlers, llms.txt, JSON-LD schema, security headers, SPF/DMARC. MCP ready.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/3DPrintHelmstedt/ai-readiness-geo-auditor", "offers": {"@type": "Offer", "price": "0.005", "priceCurrency": "USD"}}, {"@type": "SoftwareApplication", "name": "DACH Company & Impressum Enrichment + EU VIES VAT Check (MCP)", "description": "Extract legal company data from DE/AT/CH Impressum pages (HRB, USt-IdNr, legal form) with live EU VIES VAT verification, tech stack & DNS checks.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/3DPrintHelmstedt/dach-company-enrichment", "offers": {"@type": "Offer", "price": "0.006", "priceCurrency": "USD"}}, {"@type": "SoftwareApplication", "name": "SaaS & Plugin Opportunity Radar (WP, HN & GitHub, MCP)", "description": "Find underserved SaaS & plugin niches via official WordPress, Hacker News & GitHub APIs. 0-100 opportunity score, zero browser, PII-free. MCP ready.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/3DPrintHelmstedt/saas-opportunity-radar", "offers": {"@type": "Offer", "price": "0.004", "priceCurrency": "USD"}}, {"@type": "SoftwareApplication", "name": "EU Deals Monitor (MyDealz, Dealabs, HotUKDeals, Pepper)", "description": "Zero-browser EU deals monitor for MyDealz DE, Preisjaeger AT, Dealabs FR, HotUKDeals UK & Pepper feeds. Filter by keyword, price & temperature. MCP.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/3DPrintHelmstedt/eu-pepper-deals-monitor", "offers": {"@type": "Offer", "price": "0.002", "priceCurrency": "USD"}}, {"@type": "SoftwareApplication", "name": "ATS Company Jobs Scraper (Greenhouse, Lever & Ashby)", "description": "Zero-browser ATS job board scraper using official Greenhouse, Lever & Ashby JSON APIs. Auto-detects ATS, extracts remote jobs & salary. MCP ready.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/3DPrintHelmstedt/ats-company-jobs-mcp", "offers": {"@type": "Offer", "price": "0.002", "priceCurrency": "USD"}}, {"@type": "SoftwareApplication", "name": "Global KYB & Entity Verification (LEI, VIES, SEC, OFAC)", "description": "Multi-source KYB & entity due diligence across GLEIF LEI, EU VIES VAT, SEC EDGAR, US OFAC sanctions & RDAP domain age. 0-100 Trust Score. MCP ready.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/3DPrintHelmstedt/global-kyb-due-diligence-mcp", "offers": {"@type": "Offer", "price": "0.03", "priceCurrency": "USD"}}, {"@type": "SoftwareApplication", "name": "EU, UK & US Public Tenders (TED, UK OCDS & USAspending)", "description": "Monitor EU TED v3, UK Contracts Finder OCDS & USAspending.gov federal contracts in one unified JSON schema with 0-100 Bid-Fit scoring. MCP ready.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/3DPrintHelmstedt/eu-uk-us-public-tenders-mcp", "offers": {"@type": "Offer", "price": "0.006", "priceCurrency": "USD"}}]}</script>
+  <style>
+    :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#38bdf8; --ok:#10b981; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1120px; margin:0 auto; padding:28px 20px 64px; }
+    header { padding:28px 0 36px; border-bottom:1px solid var(--border); }
+    h1 { font-size:clamp(1.8rem,3.4vw,2.6rem); margin:0 0 12px; letter-spacing:-0.02em; }
+    .sub { color:var(--muted); max-width:760px; font-size:1.05rem; margin:0 0 20px; }
+    .stats { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+    .stat { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:10px 14px; font-size:.9rem; }
+    .stat strong { color:var(--accent); }
+    h2 { margin:42px 0 16px; font-size:1.45rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; justify-content:space-between; }
+    .card-head { display:flex; gap:14px; align-items:center; margin-bottom:10px; }
+    .card-head img { border-radius:12px; flex-shrink:0; }
+    .card h3 { margin:0 0 4px; font-size:1.02rem; }
+    .badge { display:inline-block; font-size:.78rem; padding:2px 8px; border-radius:999px; background:#0c4a6e; color:#bae6FD; font-weight:600; }
+    .card p { color:var(--muted); font-size:.9rem; margin:0 0 16px; }
+    .card-actions { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+    .btn { display:inline-block; background:var(--accent); color:#082f49; text-decoration:none; font-weight:700; padding:8px 14px; border-radius:8px; font-size:.88rem; }
+    .btn:hover { filter:brightness(1.08); }
+    .btn-ghost { background:transparent; color:var(--text); border:1px solid var(--border); }
+    .meta { color:var(--muted); font-size:.78rem; }
+    .table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); border-radius:12px; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th,td { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; white-space:nowrap; }
+    th { color:var(--muted); font-weight:600; background:#0f172a; }
+    .pill { padding:2px 8px; border-radius:999px; font-size:.76rem; font-weight:700; }
+    .pill.ok { background:#064e3b; color:#6ee7b7; }
+    .pill.no { background:#450a0a; color:#fca5a5; }
+    pre { background:#020617; border:1px solid var(--border); border-radius:12px; padding:16px; overflow-x:auto; font-size:.84rem; color:#e2e8f0; }
+    input.filter { background:var(--card); border:1px solid var(--border); color:var(--text); padding:8px 12px; border-radius:8px; margin-bottom:12px; width:280px; max-width:100%; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Zero-Browser Apify Actors for AI Agents (MCP) &amp; n8n</h1>
+      <p class="sub">7 ultra-fast HTTP/JSON/DNS Actors with transparent Pay-per-Event pricing, zero headless browser bloat, zero residential proxy markups, and strict PII hygiene — backed by free n8n workflow templates and live open benchmarks.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a class="btn" href="https://apify.com/3DPrintHelmstedt" target="_blank" rel="noopener">Explore Apify Store Profile &rarr;</a>
+        <a class="btn btn-ghost" href="https://github.com/Atharros/apify-mcp-toolkit" target="_blank" rel="noopener">GitHub Repo &amp; 6 n8n Templates</a>
+        <a class="btn btn-ghost" href="./llms.txt">View /llms.txt</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>7</strong> Zero-Browser Actors (256 MB RAM)</div>
+        <div class="stat"><strong>34/40 (85%)</strong> Top SaaS ship <code>/llms.txt</code></div>
+        <div class="stat"><strong>4,528</strong> Live ATS Roles Indexed</div>
+        <div class="stat">Updated <strong>2026-12-14</strong></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Hosted Apify Actors (Pay-per-Event &amp; MCP Ready)</h2>
+      <div class="grid">
+        <article class="card">
+  <div class="card-head">
+    <img src="./icons/ai-readiness-geo-auditor.png" alt="Website AI-Readiness, GEO &amp; Tech-Health Auditor (MCP Ready)" width="56" height="56" loading="lazy">
+    <div>
+      <h3>Website AI-Readiness, GEO &amp; Tech-Health Auditor (MCP Ready)</h3>
+      <span class="badge">$0.005 / domain audited</span>
+    </div>
+  </div>
+  <p>Fast zero-browser HTTP/DNS auditor for AI search readiness (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot), llms.txt, JSON-LD schema, security headers, and SPF/DMARC. Returns a 0-100 score and fixes. MCP ready.</p>
+  <div class="card-actions">
+    <a class="btn" href="https://apify.com/3DPrintHelmstedt/ai-readiness-geo-auditor" target="_blank" rel="noopener">Try on Apify &rarr;</a>
+    <span class="meta">256 MB &middot; Zero-Browser &middot; MCP</span>
+  </div>
+</article><article class="card">
+  <div class="card-head">
+    <img src="./icons/dach-company-enrichment.png" alt="DACH Company &amp; Impressum Enrichment + EU VIES VAT Check (MCP)" width="56" height="56" loading="lazy">
+    <div>
+      <h3>DACH Company &amp; Impressum Enrichment + EU VIES VAT Check (MCP)</h3>
+      <span class="badge">$0.006 / company enriched</span>
+    </div>
+  </div>
+  <p>Zero-browser DACH (DE/AT/CH) company enricher from Impressum pages: legal name, legal form, HRB/HRA, VAT ID with live EU VIES check, CMS/shop stack, and SPF/DMARC. GDPR-conscious (PII filtered by default). MCP ready.</p>
+  <div class="card-actions">
+    <a class="btn" href="https://apify.com/3DPrintHelmstedt/dach-company-enrichment" target="_blank" rel="noopener">Try on Apify &rarr;</a>
+    <span class="meta">256 MB &middot; Zero-Browser &middot; MCP</span>
+  </div>
+</article><article class="card">
+  <div class="card-head">
+    <img src="./icons/saas-opportunity-radar.png" alt="SaaS &amp; Plugin Opportunity Radar (WP, HN &amp; GitHub, MCP)" width="56" height="56" loading="lazy">
+    <div>
+      <h3>SaaS &amp; Plugin Opportunity Radar (WP, HN &amp; GitHub, MCP)</h3>
+      <span class="badge">$0.004 / opportunity item</span>
+    </div>
+  </div>
+  <p>Zero-browser opportunity radar for indie hackers, SaaS builders &amp; VCs. Queries official WordPress.org, Hacker News &amp; GitHub APIs to score high-install/low-rated plugins, stale repos, and community pain points (0-100). 100% PII-free, MCP ready.</p>
+  <div class="card-actions">
+    <a class="btn" href="https://apify.com/3DPrintHelmstedt/saas-opportunity-radar" target="_blank" rel="noopener">Try on Apify &rarr;</a>
+    <span class="meta">256 MB &middot; Zero-Browser &middot; MCP</span>
+  </div>
+</article><article class="card">
+  <div class="card-head">
+    <img src="./icons/eu-pepper-deals-monitor.png" alt="EU Deals Monitor (MyDealz, Dealabs, HotUKDeals, Pepper)" width="56" height="56" loading="lazy">
+    <div>
+      <h3>EU Deals Monitor (MyDealz, Dealabs, HotUKDeals, Pepper)</h3>
+      <span class="badge">$0.002 / deal extracted</span>
+    </div>
+  </div>
+  <p>Fast zero-browser European deals monitor via official Pepper XML feeds (MyDealz DE, Preisjaeger AT, Dealabs FR, HotUKDeals UK, Chollometro ES, Pepper PL &amp; NL). Returns merchant, numeric price, temperature &amp; clean URL. 0 PII, MCP ready.</p>
+  <div class="card-actions">
+    <a class="btn" href="https://apify.com/3DPrintHelmstedt/eu-pepper-deals-monitor" target="_blank" rel="noopener">Try on Apify &rarr;</a>
+    <span class="meta">256 MB &middot; Zero-Browser &middot; MCP</span>
+  </div>
+</article><article class="card">
+  <div class="card-head">
+    <img src="./icons/ats-company-jobs-mcp.png" alt="ATS Company Jobs Scraper (Greenhouse, Lever &amp; Ashby)" width="56" height="56" loading="lazy">
+    <div>
+      <h3>ATS Company Jobs Scraper (Greenhouse, Lever &amp; Ashby)</h3>
+      <span class="badge">$0.002 / job extracted</span>
+    </div>
+  </div>
+  <p>Fast zero-browser multi-ATS jobs API for Greenhouse, Lever &amp; Ashby. Auto-detects ATS per company slug or URL, normalizes titles, departments, remote status &amp; compensation. 0 proxies, 0 PII, MCP ready.</p>
+  <div class="card-actions">
+    <a class="btn" href="https://apify.com/3DPrintHelmstedt/ats-company-jobs-mcp" target="_blank" rel="noopener">Try on Apify &rarr;</a>
+    <span class="meta">256 MB &middot; Zero-Browser &middot; MCP</span>
+  </div>
+</article><article class="card">
+  <div class="card-head">
+    <img src="./icons/global-kyb-due-diligence-mcp.png" alt="Global KYB &amp; Entity Verification (LEI, VIES, SEC, OFAC)" width="56" height="56" loading="lazy">
+    <div>
+      <h3>Global KYB &amp; Entity Verification (LEI, VIES, SEC, OFAC)</h3>
+      <span class="badge">$0.03 / kyb dossier generated</span>
+    </div>
+  </div>
+  <p>Zero-browser KYB &amp; entity verification engine correlating 5 official APIs: GLEIF LEI (+ parents), EU VIES VAT, SEC EDGAR filings, US OFAC SDN sanctions &amp; RDAP domain age/DNS. Outputs 0-100 KYB Trust Score &amp; risk tier. 0 PII, MCP ready.</p>
+  <div class="card-actions">
+    <a class="btn" href="https://apify.com/3DPrintHelmstedt/global-kyb-due-diligence-mcp" target="_blank" rel="noopener">Try on Apify &rarr;</a>
+    <span class="meta">256 MB &middot; Zero-Browser &middot; MCP</span>
+  </div>
+</article><article class="card">
+  <div class="card-head">
+    <img src="./icons/eu-uk-us-public-tenders-mcp.png" alt="EU, UK &amp; US Public Tenders (TED, UK OCDS &amp; USAspending)" width="56" height="56" loading="lazy">
+    <div>
+      <h3>EU, UK &amp; US Public Tenders (TED, UK OCDS &amp; USAspending)</h3>
+      <span class="badge">$0.006 / tender extracted</span>
+    </div>
+  </div>
+  <p>Zero-browser transatlantic public procurement intelligence unifying TED Europa v3 (EU), UK Contracts Finder (OCDS), and USAspending.gov v2 into one schema with deadline countdown &amp; 0-100 Bid-Fit scoring. 0 proxies, 0 PII, MCP ready.</p>
+  <div class="card-actions">
+    <a class="btn" href="https://apify.com/3DPrintHelmstedt/eu-uk-us-public-tenders-mcp" target="_blank" rel="noopener">Try on Apify &rarr;</a>
+    <span class="meta">256 MB &middot; Zero-Browser &middot; MCP</span>
+  </div>
+</article>
+      </div>
+    </section>
+
+    <section id="mcp">
+      <h2>Connect All 7 Actors to Claude, Cursor or VS Code (MCP)</h2>
+      <pre><code>{
+  "mcpServers": {
+    "apify-toolkit": {
+      "command": "npx",
+      "args": [
+        "-y", "@apify/actors-mcp-server", "--actors",
+        "3DPrintHelmstedt/ai-readiness-geo-auditor,3DPrintHelmstedt/dach-company-enrichment,3DPrintHelmstedt/saas-opportunity-radar,3DPrintHelmstedt/eu-pepper-deals-monitor,3DPrintHelmstedt/ats-company-jobs-mcp,3DPrintHelmstedt/global-kyb-due-diligence-mcp,3DPrintHelmstedt/eu-uk-us-public-tenders-mcp"
+      ],
+      "env": { "APIFY_TOKEN": "&lt;YOUR_APIFY_TOKEN&gt;" }
+    }
+  }
+}</code></pre>
+    </section>
+
+    <section id="ai-benchmark">
+      <h2>Live Benchmark #1: Top 40 SaaS &amp; AI Websites — AI Search Readiness &amp; <code>llms.txt</code></h2>
+      <p class="sub">Average score: <strong>93.8/100</strong> &middot; Audited with <a href="https://apify.com/3DPrintHelmstedt/ai-readiness-geo-auditor">ai-readiness-geo-auditor</a> ($0.005/domain).</p>
+      <input class="filter" type="search" placeholder="Filter domain (e.g. stripe, openai)..." oninput="filterTable(this.value)">
+      <div class="table-wrap">
+        <table id="aiTable">
+          <thead><tr><th>#</th><th>Domain</th><th>Overall</th><th>AI-Search</th><th>/llms.txt</th><th>GPTBot</th><th>OAI-SearchBot</th><th>DMARC</th></tr></thead>
+          <tbody><tr><td>1</td><td><code>algolia.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>2</td><td><code>apify.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>3</td><td><code>clerk.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>4</td><td><code>cloudflare.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>5</td><td><code>cursor.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>6</td><td><code>datadoghq.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>7</td><td><code>framer.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>8</td><td><code>hubspot.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>9</td><td><code>mistral.ai</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>10</td><td><code>n8n.io</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>11</td><td><code>prisma.io</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>12</td><td><code>raycast.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>13</td><td><code>render.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>14</td><td><code>resend.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>15</td><td><code>retool.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>16</td><td><code>stripe.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>17</td><td><code>supabase.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>18</td><td><code>twilio.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>19</td><td><code>vercel.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>20</td><td><code>webflow.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>21</td><td><code>zapier.com</code></td><td><strong>100</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>22</td><td><code>elevenlabs.io</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>23</td><td><code>make.com</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>24</td><td><code>neon.tech</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>25</td><td><code>notion.so</code></td><td><strong>94</strong></td><td>90</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>26</td><td><code>pinecone.io</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>27</td><td><code>plausible.io</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>28</td><td><code>posthog.com</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>29</td><td><code>railway.com</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>30</td><td><code>sentry.io</code></td><td><strong>94</strong></td><td>100</td><td><span class='pill ok'>Yes</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>31</td><td><code>anthropic.com</code></td><td><strong>93</strong></td><td>88</td><td><span class='pill no'>No</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>32</td><td><code>github.com</code></td><td><strong>91</strong></td><td>85</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>33</td><td><code>langchain.com</code></td><td><strong>91</strong></td><td>85</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>34</td><td><code>linear.app</code></td><td><strong>91</strong></td><td>85</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>35</td><td><code>shopify.com</code></td><td><strong>91</strong></td><td>85</td><td><span class='pill ok'>Yes</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>36</td><td><code>airtable.com</code></td><td><strong>84</strong></td><td>73</td><td><span class='pill no'>No</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>37</td><td><code>openai.com</code></td><td><strong>84</strong></td><td>73</td><td><span class='pill no'>No</span></td><td>partial</td><td>partial</td><td>Yes</td></tr><tr><td>38</td><td><code>huggingface.co</code></td><td><strong>82</strong></td><td>73</td><td><span class='pill no'>No</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr><tr><td>39</td><td><code>figma.com</code></td><td><strong>75</strong></td><td>58</td><td><span class='pill no'>No</span></td><td>blocked</td><td>blocked</td><td>Yes</td></tr><tr><td>40</td><td><code>perplexity.ai</code></td><td><strong>24</strong></td><td>0</td><td><span class='pill no'>No</span></td><td>allowed</td><td>allowed</td><td>Yes</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ats-benchmark">
+      <h2>Live Benchmark #2: Tech &amp; AI Hiring Snapshot (3,319 Open Roles via Official ATS APIs)</h2>
+      <p class="sub">Extracted directly from Greenhouse, Ashby &amp; Lever with <a href="https://apify.com/3DPrintHelmstedt/ats-company-jobs-mcp">ats-company-jobs-mcp</a> ($0.002/job).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Company</th><th>ATS</th><th>Open Roles</th><th>Remote</th><th>AI/ML Roles</th><th>With Salary</th></tr></thead>
+          <tbody><tr><td><strong>openai</strong></td><td><code>ashby</code></td><td>899</td><td>660 (73.4%)</td><td>193</td><td>899</td></tr><tr><td><strong>stripe</strong></td><td><code>greenhouse</code></td><td>729</td><td>117 (16.0%)</td><td>49</td><td>0</td></tr><tr><td><strong>anthropic</strong></td><td><code>greenhouse</code></td><td>716</td><td>66 (9.2%)</td><td>172</td><td>0</td></tr><tr><td><strong>cloudflare</strong></td><td><code>greenhouse</code></td><td>555</td><td>95 (17.1%)</td><td>39</td><td>0</td></tr><tr><td><strong>datadog</strong></td><td><code>greenhouse</code></td><td>399</td><td>74 (18.5%)</td><td>24</td><td>0</td></tr><tr><td><strong>palantir</strong></td><td><code>lever</code></td><td>310</td><td>1 (0.3%)</td><td>13</td><td>0</td></tr><tr><td><strong>coinbase</strong></td><td><code>greenhouse</code></td><td>246</td><td>212 (86.2%)</td><td>27</td><td>0</td></tr><tr><td><strong>ramp</strong></td><td><code>ashby</code></td><td>186</td><td>170 (91.4%)</td><td>13</td><td>186</td></tr><tr><td><strong>figma</strong></td><td><code>greenhouse</code></td><td>150</td><td>1 (0.7%)</td><td>22</td><td>0</td></tr><tr><td><strong>perplexity</strong></td><td><code>ashby</code></td><td>147</td><td>72 (49.0%)</td><td>23</td><td>147</td></tr><tr><td><strong>elevenlabs</strong></td><td><code>ashby</code></td><td>83</td><td>72 (86.7%)</td><td>4</td><td>83</td></tr><tr><td><strong>vercel</strong></td><td><code>greenhouse</code></td><td>77</td><td>4 (5.2%)</td><td>2</td><td>0</td></tr><tr><td><strong>linear</strong></td><td><code>ashby</code></td><td>31</td><td>31 (100.0%)</td><td>2</td><td>31</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="kyb-benchmark">
+      <h2>Live Showcase #3: Global KYB 5-Source Verification (GLEIF LEI, EU VIES, SEC, OFAC &amp; RDAP)</h2>
+      <p class="sub">Correlated in seconds by <a href="https://apify.com/3DPrintHelmstedt/global-kyb-due-diligence-mcp">global-kyb-due-diligence-mcp</a> ($0.03/entity).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Company</th><th>Country</th><th>KYB Score</th><th>Risk</th><th>GLEIF LEI</th><th>SEC</th><th>OFAC</th><th>Domain Age</th></tr></thead>
+          <tbody><tr><td><strong>Siemens Aktiengesellschaft</strong></td><td>DE</td><td><strong>100</strong></td><td><span class='pill ok'>LOW</span></td><td><code>W38RGI023J3WT1HWRP32</code></td><td>-</td><td>CLEAR</td><td>40.2y</td></tr><tr><td><strong>SAP SE</strong></td><td>DE</td><td><strong>80</strong></td><td><span class='pill ok'>LOW</span></td><td><code>529900D6BF99LW9R2E68</code></td><td>SAP</td><td>CLEAR</td><td>31.9y</td></tr><tr><td><strong>Allianz SE</strong></td><td>DE</td><td><strong>85</strong></td><td><span class='pill ok'>LOW</span></td><td><code>529900K9B0N5BT694847</code></td><td>-</td><td>CLEAR</td><td>29.6y</td></tr><tr><td><strong>Deutsche Telekom AG</strong></td><td>DE</td><td><strong>100</strong></td><td><span class='pill ok'>LOW</span></td><td><code>549300V9QSIG4WX4GJ96</code></td><td>DTEGY</td><td>CLEAR</td><td>31.7y</td></tr><tr><td><strong>Apple Inc.</strong></td><td>US</td><td><strong>100</strong></td><td><span class='pill ok'>LOW</span></td><td><code>HWUPKR0MPOU8FGXBT394</code></td><td>AAPL</td><td>CLEAR</td><td>39.8y</td></tr><tr><td><strong>Microsoft Corporation</strong></td><td>US</td><td><strong>100</strong></td><td><span class='pill ok'>LOW</span></td><td><code>INR2EJN1ERAN0W5ZP974</code></td><td>MSFT</td><td>CLEAR</td><td>35.6y</td></tr><tr><td><strong>NVIDIA Corporation</strong></td><td>US</td><td><strong>100</strong></td><td><span class='pill ok'>LOW</span></td><td><code>549300S4KLFTLO7GSQ80</code></td><td>NVDA</td><td>CLEAR</td><td>33.7y</td></tr><tr><td><strong>Stripe, Inc.</strong></td><td>US</td><td><strong>85</strong></td><td><span class='pill ok'>LOW</span></td><td><code>549300CLHGIPTCYHQ143</code></td><td>-</td><td>CLEAR</td><td>31.3y</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span>Built by <a href="https://apify.com/3DPrintHelmstedt">3DPrintHelmstedt</a> &middot; MIT Licensed Templates &amp; Benchmarks</span>
+      <span><a href="https://github.com/Atharros/apify-mcp-toolkit/tree/main/n8n">Download 6 n8n Workflows</a> &middot; <a href="./llms.txt">llms.txt</a> &middot; <a href="./sitemap.xml">sitemap.xml</a></span>
+    </footer>
+  </div>
+  <script>
+    function filterTable(q) {
+      q = q.toLowerCase();
+      document.querySelectorAll('#aiTable tbody tr').forEach(tr => {
+        tr.style.display = tr.textContent.toLowerCase().includes(q) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
